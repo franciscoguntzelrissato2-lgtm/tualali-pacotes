@@ -1,6 +1,8 @@
 Package: tualali-desktop
-Version: 0.1.0+202611131837
 Architecture: all
+Version: 0.1.0+202611131837
+Priority: optional
+Section: misc
 Maintainer: Tualali OS <noreply@users.noreply.github.com>
 Installed-Size: 5536
 Depends: bash, python3, python3-gi, gir1.2-gtk-3.0, librsvg2-bin, dconf-cli, curl, zenity, icoutils, gir1.2-webkit2-4.1, bluez, gnome-shell-extension-dash-to-panel, libglib2.0-bin, libglib2.0-dev-bin, gnome-software, gnome-software-plugin-flatpak, flatpak, libnotify-bin
@@ -9,16 +11,17 @@ Size: 5271836
 MD5sum: 79347134665afaefe007139308b85d3e
 SHA1: bc5f53ca0844e7b06413ad6fc104859d61aef78f
 SHA256: 583bd9623857d2e2bc6f3baec65b8a96dea921e7849829dec94da729de7a4b85
-Section: misc
-Priority: optional
+SHA512: fc7f293c8d861e4f170ff06900d9455222244792de541f57c7eb30f8e9b5fcf07bdcff2bbb58d409f4c746ed20aa360e5a8ca52fb69fd83e4c9f704625339eef
 Description: Identidade, loja, atualizador e ajustes do Tualali OS
  Visual GNOME do Tualali, Loja Tualali, atualizador, diagnostico,
  Instalador de Pacotes, Empacotador Tualali (.exe para .deb com Wine),
  ajustes de Wi-Fi Broadcom para Macs e integracao do instalador.
 
 Package: tualali-desktop
-Version: 0.1.0+202611131845
 Architecture: all
+Version: 0.1.0+202611131845
+Priority: optional
+Section: misc
 Maintainer: Tualali OS <noreply@users.noreply.github.com>
 Installed-Size: 5544
 Depends: bash, python3, python3-gi, gir1.2-gtk-3.0, librsvg2-bin, dconf-cli, curl, zenity, icoutils, gir1.2-webkit2-4.1, bluez, gnome-shell-extension-dash-to-panel, libglib2.0-bin, libglib2.0-dev-bin, gnome-software, gnome-software-plugin-flatpak, flatpak, libnotify-bin
@@ -27,16 +30,17 @@ Size: 5272248
 MD5sum: ab7f2df8909bde4811e9271e462d1ed8
 SHA1: 7b8a45d9f50f693ae78bd7ebdf5c23f4f429c800
 SHA256: 6855d44b7cd0e5cc05a46ff3dbc68579271a71d5d90ebf24d68caf34cb802cb7
-Section: misc
-Priority: optional
+SHA512: 3b33a932b7a68384418ae84c0c22ac0eceef8e69d7d5b764a15cd30613a026cab0962cffc9a0cec5e2ff6f4791b046abbecf3cbcc50165d2efa722aabb004df0
 Description: Identidade, loja, atualizador e ajustes do Tualali OS
  Visual GNOME do Tualali, Loja Tualali, atualizador, diagnostico,
  Instalador de Pacotes, Empacotador Tualali (.exe para .deb com Wine),
  ajustes de Wi-Fi Broadcom para Macs e integracao do instalador.
 
 Package: tualali-desktop
-Version: 0.1.0+202611131911
 Architecture: all
+Version: 0.1.0+202611131911
+Priority: optional
+Section: misc
 Maintainer: Tualali OS <noreply@users.noreply.github.com>
 Installed-Size: 5552
 Depends: bash, python3, python3-gi, gir1.2-gtk-3.0, librsvg2-bin, dconf-cli, curl, zenity, icoutils, gir1.2-webkit2-4.1, bluez, gnome-shell-extension-dash-to-panel, libglib2.0-bin, libglib2.0-dev-bin, gnome-software, gnome-software-plugin-flatpak, flatpak, libnotify-bin
@@ -45,16 +49,17 @@ Size: 5272384
 MD5sum: b87d31b48b015ee4f8038886949e085d
 SHA1: c1e2c2ee186bc6f3e46fd867ae18b55ac63235bd
 SHA256: 2e07f1e6bef4653e5f8bf5daff28e69a82c6590c67553d0bf65021a2051cc88d
-Section: misc
-Priority: optional
+SHA512: 1e90af73e14cebe0906c196ad737f22cdd2a632ffff59ab1112ea3b8aeff95016bda10a7503330cc24cfd3935c6380bfe1c96bb15f1585d4a6a48bd08e1a63f7
 Description: Identidade, loja, atualizador e ajustes do Tualali OS
  Visual GNOME do Tualali, Loja Tualali, atualizador, diagnostico,
  Instalador de Pacotes, Empacotador Tualali (.exe para .deb com Wine),
  ajustes de Wi-Fi Broadcom para Macs e integracao do instalador.
 
 Package: tualali-desktop
-Version: 0.1.2
 Architecture: all
+Version: 0.1.2
+Priority: optional
+Section: misc
 Maintainer: Tualali OS <noreply@users.noreply.github.com>
 Installed-Size: 5552
 Depends: bash, python3, python3-gi, gir1.2-gtk-3.0, librsvg2-bin, dconf-cli, curl, zenity, icoutils, gir1.2-webkit2-4.1, bluez, gnome-shell-extension-dash-to-panel, libglib2.0-bin, libglib2.0-dev-bin, gnome-software, gnome-software-plugin-flatpak, flatpak, libnotify-bin
@@ -63,16 +68,17 @@ Size: 5272788
 MD5sum: 760f5851a5ddab51e97b0d0b84158bc9
 SHA1: 1cf12f2a5099d0a8d74251e8642c829dc9e02037
 SHA256: 88f4ae16201b1c3676611ce08f7d9325c469c918404c9a18c102739558129725
-Section: misc
-Priority: optional
+SHA512: f0bf9ab7a6ae0e7dbf9122dd627dd0696268968fa659a2594b282cdeba8e6a02eaf7d608c721b4ef81717e6ae7f176a597b124b788992cda37c058d60a890a51
 Description: Identidade, loja, atualizador e ajustes do Tualali OS
  Visual GNOME do Tualali, Loja Tualali, atualizador, diagnostico,
  Instalador de Pacotes, Empacotador Tualali (.exe para .deb com Wine),
  ajustes de Wi-Fi Broadcom para Macs e integracao do instalador.
 
 Package: tualali-desktop
-Version: 0.1.3
 Architecture: all
+Version: 0.1.3
+Priority: optional
+Section: misc
 Maintainer: Tualali OS <noreply@users.noreply.github.com>
 Installed-Size: 5560
 Depends: bash, python3, python3-gi, gir1.2-gtk-3.0, librsvg2-bin, dconf-cli, curl, zenity, icoutils, gir1.2-webkit2-4.1, bluez, gnome-shell-extension-dash-to-panel, libglib2.0-bin, libglib2.0-dev-bin, gnome-software, gnome-software-plugin-flatpak, flatpak, libnotify-bin, broadcom-sta-dkms, firmware-iwlwifi, firmware-realtek, firmware-brcm80211, firmware-sof-signed
@@ -81,16 +87,17 @@ Size: 5273510
 MD5sum: 968f81a7bebcc4615762ec5a26c6f05d
 SHA1: dc3df72fadbbdbc893867ac877598467f81f8981
 SHA256: 17902c033c1e0622b3b32265cd66e51e4c286deaa9cc442c6aa6a76a94e8c545
-Section: misc
-Priority: optional
+SHA512: a8a3c2eac73ad2af160563c27beef3b28e10955909acc2de795ecb6456051978608025e7430a343a4ebb06e2a2369b5903a44d80f882086e53a8491747dc78d3
 Description: Identidade, loja, atualizador e ajustes do Tualali OS
  Visual GNOME do Tualali, Loja Tualali, atualizador, diagnostico,
  Instalador de Pacotes, Empacotador Tualali (.exe para .deb com Wine),
  ajustes de Wi-Fi Broadcom para Macs e integracao do instalador.
 
 Package: tualali-desktop
-Version: 0.1.4
 Architecture: all
+Version: 0.1.4
+Priority: optional
+Section: misc
 Maintainer: Tualali OS <noreply@users.noreply.github.com>
 Installed-Size: 5560
 Depends: bash, python3, python3-gi, gir1.2-gtk-3.0, librsvg2-bin, dconf-cli, curl, zenity, icoutils, gir1.2-webkit2-4.1, bluez, gnome-shell-extension-dash-to-panel, libglib2.0-bin, libglib2.0-dev-bin, gnome-software, gnome-software-plugin-flatpak, flatpak, libnotify-bin, broadcom-sta-dkms, firmware-iwlwifi, firmware-realtek, firmware-brcm80211, firmware-sof-signed
@@ -99,16 +106,17 @@ Size: 5273826
 MD5sum: bf0a347a7ee620df4ce3a50649303c3b
 SHA1: fee089cda95fd68f52ee5c617d195a0bdef67320
 SHA256: ce4273d8c8047650f90f715c4962d9bca226dcbdc722783d706939a02754585f
-Section: misc
-Priority: optional
+SHA512: 738b18e32a86e45923f04eb748c591a7de4f2626d5de971c36c881e080cf87bf1756e304780167cad29bdb4ec462d0c7afb1f356334119c8690dc79dcfd7d207
 Description: Identidade, loja, atualizador e ajustes do Tualali OS
  Visual GNOME do Tualali, Loja Tualali, atualizador, diagnostico,
  Instalador de Pacotes, Empacotador Tualali (.exe para .deb com Wine),
  ajustes de Wi-Fi Broadcom para Macs e integracao do instalador.
 
 Package: tualali-desktop
-Version: 0.1.4.1
 Architecture: all
+Version: 0.1.4.1
+Priority: optional
+Section: misc
 Maintainer: Tualali OS <noreply@users.noreply.github.com>
 Installed-Size: 5560
 Depends: bash, python3, python3-gi, gir1.2-gtk-3.0, librsvg2-bin, dconf-cli, curl, zenity, icoutils, gir1.2-webkit2-4.1, bluez, gnome-shell-extension-dash-to-panel, libglib2.0-bin, libglib2.0-dev-bin, gnome-software, gnome-software-plugin-flatpak, flatpak, libnotify-bin, broadcom-sta-dkms, firmware-iwlwifi, firmware-realtek, firmware-brcm80211, firmware-sof-signed
@@ -117,10 +125,8 @@ Size: 5274552
 MD5sum: f1354a700721470f873480d75e3ec3e1
 SHA1: 58d62681a03d1ac002eb1f9a2eee773f7dd7472c
 SHA256: 511c6831653eb003bfbe7757bf2c0442c69afe75aa18490d888d78ad383fa0a0
-Section: misc
-Priority: optional
+SHA512: ce64550946210dc2a22155d01dbc069e2f1517cdb1d47b526f9e94ad068337b18e674d90264b72a5c35bebc437c8eb84097a7879e934b8e7873b17b409dab9bc
 Description: Identidade, loja, atualizador e ajustes do Tualali OS
  Visual GNOME do Tualali, Loja Tualali, atualizador, diagnostico,
  Instalador de Pacotes, Empacotador Tualali (.exe para .deb com Wine),
  ajustes de Wi-Fi Broadcom para Macs e integracao do instalador.
-
