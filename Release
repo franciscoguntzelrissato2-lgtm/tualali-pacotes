@@ -3,9 +3,9 @@ Label: Tualali OS
 Suite: tualali
 Codename: tualali
 Architectures: all amd64
-Date: Sun, 13 Dec 2026 01:12:19 +0000
+Date: Fri, 18 Dec 2026 12:19:31 +0000
 Description: Pacotes do Tualali OS
 MD5Sum:
- 7f7f173559ce97446c4080090370f056 13896 Packages
+ ad4e87e83b9197d342f16e8a2ceeb0b9 15112 Packages
 SHA256:
- 987d1acf3f7f36fced410b3debc91b72554ff95217c76a089644a1b52ce80dc2 13896 Packages
+ 945962bb3a626c867cae910e7bff922456e270d810c4138adb3e7222fcc9b548 15112 Packages
