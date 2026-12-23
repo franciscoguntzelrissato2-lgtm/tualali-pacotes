@@ -223,6 +223,26 @@ Description: Identidade, loja, atualizador e ajustes do Tualali OS
  recuperacao; dependencias do Graphics embutidas, sem download).
 
 Package: tualali-desktop
+Version: 0.1.19
+Architecture: all
+Maintainer: Tualali OS <noreply@users.noreply.github.com>
+Installed-Size: 13776
+Depends: bash, python3, python3-gi, python3-cairo, python3-gi-cairo, gir1.2-gtk-3.0, librsvg2-bin, dconf-cli, curl, zenity, icoutils, gir1.2-webkit2-4.1, bluez, gnome-shell-extension-dash-to-panel, libglib2.0-bin, libglib2.0-dev-bin, gnome-software, gnome-software-plugin-flatpak, flatpak, libnotify-bin, plymouth-themes, broadcom-sta-dkms, firmware-iwlwifi, firmware-realtek, firmware-brcm80211, firmware-sof-signed
+Filename: pool/tualali-desktop_0.1.19_all.deb
+Size: 11114788
+MD5sum: 7df2669d8eb0cbd0551a8903b8c8f47a
+SHA1: 9b4b2c04134fbc800fa00dec1b7c7f6999f21248
+SHA256: 7f5132dd683469ad1953bacda0a08eb5c5553a18b722cba331cc3ca8594a88d2
+Section: misc
+Priority: optional
+Description: Identidade, loja, atualizador e ajustes do Tualali OS
+ Visual GNOME do Tualali, Loja Tualali, atualizador, diagnostico,
+ Instalador de Pacotes, programas do Windows (.exe/.msi executando com Wine, Empacotador opcional), AppImage e Flatpak, sem animacao do inicio,
+ ajustes de Wi-Fi Broadcom para Macs, integracao do instalador e
+ Tualali Graphics (sessao propria no login, GNOME preservado como
+ recuperacao; dependencias do Graphics embutidas, sem download).
+
+Package: tualali-desktop
 Version: 0.1.2
 Architecture: all
 Maintainer: Tualali OS <noreply@users.noreply.github.com>
