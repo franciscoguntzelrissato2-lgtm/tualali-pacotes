@@ -783,3 +783,173 @@ Description: Identidade, loja, atualizador e ajustes do Tualali OS
  assistente de voz offline em pt-BR chamada pela tecla Alt, circulo
  no topo da tela, resposta falada com texto ao lado).
 
+Package: tualali-alia-libs-base
+Architecture: all
+Version: 0.1.42
+Priority: optional
+Section: misc
+Maintainer: Tualali OS <noreply@users.noreply.github.com>
+Installed-Size: 43052
+Replaces: tualali-desktop (<= 0.1.42)
+Filename: pool/tualali-alia-libs-base_0.1.42_all.deb
+Size: 8267988
+MD5sum: 91ba7bab22360166c886e168c1f5d1de
+SHA1: 15cd351e3b6168ecd77d07706d7b89ea602158dd
+SHA256: 44b956516d24205fac2e15cb9c0d23fb1294fd19119e1f116a6687a7ab6d72ad
+SHA512: d8d5dcb1adf5dd03067320e80f78a462f03a47acd890cbf32dc0478185e93ef167989cd236ae20dc1af33d13461c376468dc4666979281d0c9b72fd88e5bc4d1
+Description: Bibliotecas da Alia (base: numpy)
+
+Package: tualali-alia-libs-escuta
+Architecture: all
+Version: 0.1.42
+Priority: optional
+Section: misc
+Maintainer: Tualali OS <noreply@users.noreply.github.com>
+Installed-Size: 26360
+Depends: tualali-alia-libs-voz (= 0.1.42)
+Replaces: tualali-desktop (<= 0.1.42)
+Filename: pool/tualali-alia-libs-escuta_0.1.42_all.deb
+Size: 3236776
+MD5sum: d1ef6ec3a0fb0f8835a76e8a486e8b16
+SHA1: 9ca1151f3ebca60fede3e15d424348390cf997be
+SHA256: ff6a6e550a395f6da32492f7d41d6cb5c1854ee05f56dff1132f68c36d2366e1
+SHA512: 08f3d7d5956729218977dd0e37066a39dcc7c0ab332ff102da394bcca81b23f5d7cf2258f5f28b6f0de95aaf8ed5745e56c31d68de0f4c136e94bb334aa1b669
+Description: Bibliotecas da Alia (escuta: vosk)
+
+Package: tualali-alia-libs-voz
+Architecture: all
+Version: 0.1.42
+Priority: optional
+Section: misc
+Maintainer: Tualali OS <noreply@users.noreply.github.com>
+Installed-Size: 79356
+Depends: tualali-alia-libs-base (= 0.1.42)
+Replaces: tualali-desktop (<= 0.1.42)
+Filename: pool/tualali-alia-libs-voz_0.1.42_all.deb
+Size: 16588948
+MD5sum: 9e39fa72432d51037c82d67129c4ae4e
+SHA1: e2f377450db1540034739ff29223c83dd48cfc4b
+SHA256: 830b5885f0b530cb76149aa414253f1e23aedded6eeb65968b309dc3e6aa77db
+SHA512: fb03bf405d972034a358472feb6cd7df0339d65ebffb25fa5b157c60656b2f01a3ddabb568a2c1eab97641cf80263c8bb19178439d6e564219577f866dfc918b
+Description: Bibliotecas da Alia (voz: onnxruntime e piper)
+
+Package: tualali-alia-modelo-escuta-1
+Architecture: all
+Version: 0.1.42
+Priority: optional
+Section: misc
+Maintainer: Tualali OS <noreply@users.noreply.github.com>
+Installed-Size: 38880
+Replaces: tualali-desktop (<= 0.1.42)
+Filename: pool/tualali-alia-modelo-escuta-1_0.1.42_all.deb
+Size: 16415456
+MD5sum: bfbe745ace8e40ab1ce770037cec3a9a
+SHA1: e8afd2fda462239d1306547bd34126e6287e250d
+SHA256: 749b8f1d447b508bdf7b2491025945e459362829182abf844e2d72d0687d4f63
+SHA512: a03e60ce3d800c9feff3feb0fb271e17533c2fd970740ba2b9709d3deb4ee31ff45e91b5dc2d6b755ed8ee1c31005d68115ab9d176c7641456e43cc1ed866fe2
+Description: Modelo de escuta da Alia em pt-BR (parte 1 de 2)
+
+Package: tualali-alia-modelo-escuta-2
+Architecture: all
+Version: 0.1.42
+Priority: optional
+Section: misc
+Maintainer: Tualali OS <noreply@users.noreply.github.com>
+Installed-Size: 13464
+Replaces: tualali-desktop (<= 0.1.42)
+Filename: pool/tualali-alia-modelo-escuta-2_0.1.42_all.deb
+Size: 12419468
+MD5sum: 02e53e37ac69380aded9421c799fa32f
+SHA1: 3fb011fcaae065c013623cd2f022bf4ab50257f6
+SHA256: 846e1cda737afd7f42e870f3528f676d744e3bdd9c2d1931d8d6da8cf71b2e7d
+SHA512: f9a840ac592cf4964f1ab1a483a95cb71e39fbd963f7a8d3045c5fedb33ae9486422ab43787042b3f5217bbbcc343961e0ed7281dc8ae8f3ffe8a201165f954a
+Description: Modelo de escuta da Alia em pt-BR (parte 2 de 2)
+
+Package: tualali-alia-modelo-voz-1
+Architecture: all
+Version: 0.1.42
+Priority: optional
+Section: misc
+Maintainer: Tualali OS <noreply@users.noreply.github.com>
+Installed-Size: 20588
+Replaces: tualali-desktop (<= 0.1.42)
+Filename: pool/tualali-alia-modelo-voz-1_0.1.42_all.deb
+Size: 19110152
+MD5sum: f9b5074982e05451910d83e53f2f06a3
+SHA1: 37438f87e157354a2382e4c69ff21e32e9dc9292
+SHA256: ad79087e93c43552ea94a2af9df939a5a5f2d2fc8de9337ad6df9857b7982e03
+SHA512: 9ef9227586f386b2a1b36381cb7bc7cd631d345ac07febddc981f5c798316e5f47b65dc92530ffba2c8c8cb306e585651a6d91aaf067d024a937f2315b2314dd
+Description: Modelo de voz da Alia em pt-BR (parte 1 de 3)
+
+Package: tualali-alia-modelo-voz-2
+Architecture: all
+Version: 0.1.42
+Priority: optional
+Section: misc
+Maintainer: Tualali OS <noreply@users.noreply.github.com>
+Installed-Size: 20588
+Replaces: tualali-desktop (<= 0.1.42)
+Filename: pool/tualali-alia-modelo-voz-2_0.1.42_all.deb
+Size: 19552668
+MD5sum: 6bdeff42c54234a91d0e901adce5a57c
+SHA1: f33914f4e315443b178fa656dfd50eca4e84698a
+SHA256: 2eae184db5653c6a41c62f72322cd5309b34e3f626c086ffc7973bfaf6a86fca
+SHA512: 0029a8d5ec35944e5be43e2cc247684f30d68b3ed8acbc6420e8792bf0246b3bfb2583cf8527082d505aacc18bd8a467781259c2ef4553f7c3644a2078b76a25
+Description: Modelo de voz da Alia em pt-BR (parte 2 de 3)
+
+Package: tualali-alia-modelo-voz-3
+Architecture: all
+Version: 0.1.42
+Priority: optional
+Section: misc
+Maintainer: Tualali OS <noreply@users.noreply.github.com>
+Installed-Size: 20584
+Replaces: tualali-desktop (<= 0.1.42)
+Filename: pool/tualali-alia-modelo-voz-3_0.1.42_all.deb
+Size: 19387592
+MD5sum: 8a5c0c42ace1fb440040917369ff23fb
+SHA1: f34cdc6b4e94d15aec8a3c24a15b9039e498ad2f
+SHA256: 9739e887cf287aeff54db2af552d1e8a75ec29988d8832d5f94ff8bc506d96cd
+SHA512: 13e04dfd6811437173f295511fddd09023a29f6fde2d95907b7cef43aabf33ef159cd9f30830112b24ea58b3007c906acd94cf2c2e20e67121be5f3faba2795b
+Description: Modelo de voz da Alia em pt-BR (parte 3 de 3)
+
+Package: tualali-alia
+Architecture: all
+Version: 0.1.42
+Priority: optional
+Section: misc
+Maintainer: Tualali OS <noreply@users.noreply.github.com>
+Installed-Size: 8
+Depends: tualali-alia-libs-voz (= 0.1.42), tualali-alia-libs-escuta (= 0.1.42), tualali-alia-modelo-escuta-1 (= 0.1.42), tualali-alia-modelo-escuta-2 (= 0.1.42), tualali-alia-modelo-voz-1 (= 0.1.42), tualali-alia-modelo-voz-2 (= 0.1.42), tualali-alia-modelo-voz-3 (= 0.1.42)
+Replaces: tualali-desktop (<= 0.1.42)
+Filename: pool/tualali-alia_0.1.42_all.deb
+Size: 1612
+MD5sum: f9018645ce380d83e9ac63a37d0def09
+SHA1: 90873746031892d242555cd9b4ddaf8aef29436e
+SHA256: a11a7e74272144825a30376c06318ceee531439216a121ddfc702651f8abcbd7
+SHA512: ccee04734b2ef950460304a32cb349c09243e30654f022439e655f87869a9d90fedaec72b77eb2e6a98e6b18002b25ed034cefa2277f964e56b3c0c41c6b9db5
+Description: Alia, assistente de voz offline do Tualali OS
+
+Package: tualali-desktop
+Architecture: all
+Version: 0.1.42
+Priority: optional
+Section: misc
+Maintainer: Tualali OS <noreply@users.noreply.github.com>
+Installed-Size: 21036
+Depends: tualali-alia (= 0.1.42), bash, pkexec, polkitd, python3, python3-gi, python3-cairo, python3-gi-cairo, gir1.2-gtk-3.0, librsvg2-bin, dconf-cli, curl, zenity, icoutils, gir1.2-webkit2-4.1, bluez, gnome-shell-extension-dash-to-panel, libglib2.0-bin, libglib2.0-dev-bin, gnome-software, gnome-software-plugin-flatpak, flatpak, libnotify-bin, plymouth-themes, broadcom-sta-dkms, firmware-iwlwifi, firmware-realtek, firmware-brcm80211, firmware-sof-signed
+Filename: pool/tualali-desktop_0.1.42_all.deb
+Size: 16771380
+MD5sum: d0473bfd11778289e507a2e374d15a55
+SHA1: bba9ced8fff875ad15bb90fdbd1d7a20b5031031
+SHA256: 1663db36304682b643fde86aba94d903ff70de19f79ed2bdc3c6bccbc74bf9f1
+SHA512: bd88710fb945952c886e4e726ed6ad1c75d479abba81865775ed8c19e68d7884676500458203a0eed044fbab3bb993ddb4a47b0a1bbd6576ac909751e5447c93
+Description: Identidade, loja, atualizador e ajustes do Tualali OS
+ Visual GNOME do Tualali, Loja Tualali, atualizador, diagnostico,
+ Instalador de Pacotes, programas do Windows (.exe/.msi executando com Wine, Empacotador opcional), AppImage e Flatpak, sem animacao do inicio,
+ ajustes de Wi-Fi Broadcom para Macs, integracao do instalador e
+ Tualali Graphics (sessao propria no login, GNOME preservado como
+ recuperacao; dependencias do Graphics e do som embutidas, sem
+ download; som garantido na sessao com teclas de volume e OSD; Alia,
+ assistente de voz offline em pt-BR chamada pela tecla Alt, circulo
+ no topo da tela, resposta falada com texto ao lado; 0.1.42 Atualizacao de Software honesta (atualizado so com procura completa, candidato presente e pacote integro; candidato ausente/meio-configurado e erro; link do .deb tambem com atualizacao disponivel; helper com versao-alvo conferida, escopo simulado/listado sem full-upgrade/autoremove cegos, pre-voo de arquitetura/downgrade/simulacao no .deb sem apt -f remover o desktop); 0.1.41 Alia confere e isola os modelos de escuta/voz (falha nativa nao derruba o daemon, log com a causa, daemon antigo encerrado na atualizacao); 0.1.40 Alia grava com parec --raw (parecord sem --raw falhava ao abrir arquivo), pw-record com limite e arecord via PipeWire; 0.1.37 acorda fonte suspensa e porta mic; 0.1.35 Alia conversa continuamente, abre apps por nome aproximado confirmando, Wi-Fi, pesquisa no navegador e assistente pessoal seguro).
